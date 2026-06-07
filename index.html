@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejas Dattatraya Falke | Backend Developer & AI Engineer Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Tejas Dattatraya Falke, a Python & Django Backend Developer transitioning into AI Engineering. Explore interactive projects, skills charts, live GitHub statistics, and an AI chat assistant.">
+    <meta name="keywords" content="Tejas Dattatraya Falke, Tejas Falke, Backend Developer, AI Engineering, Python, Django, Django REST Framework, Machine Learning, Portfolio, Pune">
+    <meta name="author" content="Tejas Dattatraya Falke">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tejas Dattatraya Falke | Backend & AI Engineering">
+    <meta property="og:description" content="Portfolio of Tejas Dattatraya Falke, a Python & Django Backend Developer transitioning into AI Engineering. Built as a high-fidelity interactive SaaS dashboard.">
+    <meta property="og:url" content="https://github.com/tedy-art">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Tejas Dattatraya Falke | Backend & AI Engineering">
+    <meta property="twitter:description" content="Portfolio of Tejas Dattatraya Falke, a Python & Django Backend Developer transitioning into AI Engineering.">
+
+    <!-- Web App & PWA Settings -->
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icon Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Chart.js for Skills Radar and Activity Chart -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Neural Network Background Canvas -->
+    <canvas id="neural-bg" class="particles-bg"></canvas>
+
+    <!-- Global Glassmorphic Header -->
+    <header class="glass-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">&lt;</span>TDF<span class="logo-accent"> // AI_ENG&gt;</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#dashboard" class="nav-link active"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+                <a href="#skills" class="nav-link"><i data-lucide="brain"></i> Skills</a>
+                <a href="#timeline" class="nav-link"><i data-lucide="git-branch"></i> Timeline</a>
+                <a href="#projects" class="nav-link"><i data-lucide="folder-code"></i> Projects</a>
+                <a href="#ask-ai" class="nav-link"><i data-lucide="bot"></i> Ask AI</a>
+                <a href="#blog" class="nav-link"><i data-lucide="book-open"></i> Blog</a>
+                <a href="#contact" class="nav-link"><i data-lucide="mail"></i> Contact</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="terminal-trigger" class="btn-icon btn-terminal" title="Toggle Terminal Console (Press `)" aria-label="Open developer terminal">
+                    <i data-lucide="terminal"></i>
+                    <span class="shortcut-badge">`</span>
+                </button>
+                <button id="theme-toggle" class="btn-icon btn-theme" title="Toggle Theme" aria-label="Toggle theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <!-- SECTION 1: HERO -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-text-container">
+                    <div class="status-badge-wrapper">
+                        <span class="pulse-ring"></span>
+                        <span class="status-badge-text">Available for Opportunities // Remote</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Building Intelligent Software with <span class="gradient-text text-python">Python</span>, 
+                        <span class="gradient-text text-django">Django</span>, and <span class="gradient-text text-ai">AI</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Backend Developer <span class="separator">|</span> AI Engineering Learner <span class="separator">|</span> MCA Graduate <span class="separator">|</span> Turning Ideas into Scalable Applications
+                    </p>
+                    
+                    <p class="hero-description">
+                        I am <strong>Tejas Dattatraya Falke</strong>. With a solid foundation in Python, Django REST frameworks, and relational databases, I build scalable business logic. Currently expanding my expertise toward LLM integrations, intelligent agents, and custom RAG systems to build the next generation of software.
+                    </p>
+                    
+                    <div class="hero-cta-group">
+                        <a href="#contact" class="btn btn-primary"><i data-lucide="user-check"></i> Hire Me</a>
+                        <a href="#ask-ai" class="btn btn-secondary"><i data-lucide="message-square"></i> Chat with Ask Tejas AI</a>
+                        <button id="terminal-cta" class="btn btn-tertiary"><i data-lucide="terminal"></i> Run Console</button>
+                    </div>
+
+                    <div class="hero-quick-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Location:</span>
+                            <span class="meta-val">Pune, India (Remote-friendly)</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Education:</span>
+                            <span class="meta-val">MCA, Pune University (2022)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Avatar & High-tech Widget -->
+                <div class="hero-visual-container">
+                    <div class="avatar-card glass-card">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-frame">
+                            <!-- Visual Neural Core representing AI transition -->
+                            <div class="neural-core">
+                                <div class="core-orbit core-orbit-1"></div>
+                                <div class="core-orbit core-orbit-2"></div>
+                                <div class="core-orbit core-orbit-3"></div>
+                                <div class="core-center">
+                                    <i data-lucide="cpu" class="core-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="avatar-details">
+                            <h3>Tejas Dattatraya Falke</h3>
+                            <p class="role-animator">Initializing AI Systems...</p>
+                            
+                            <div class="system-stats-grid">
+                                <div class="sys-stat">
+                                    <div class="stat-lbl">Backend Core</div>
+                                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 75%"></div></div>
+                                    <div class="stat-val">Django ORM / DRF</div>
+                                </div>
+                                <div class="sys-stat">
+                                    <div class="stat-lbl">AI Agentic Node</div>
+                                    <div class="stat-bar"><div class="stat-bar-fill" style="width: 35%"></div></div>
+                                    <div class="stat-val">RAG / LangChain</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: VISITOR ANALYTICS DASHBOARD -->
+        <section id="dashboard" class="dashboard-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">System Metrics</span>
+                    <h2>Visitor Operations Analytics</h2>
+                    <p class="section-desc">A live SaaS-style dashboard monitoring active visitor logs and pipeline stats.</p>
+                </div>
+
+                <div class="metrics-grid">
+                    <!-- Session Duration -->
+                    <div class="metric-card glass-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Active Session Duration</span>
+                            <i data-lucide="clock" class="metric-icon"></i>
+                        </div>
+                        <div class="metric-value" id="session-duration">00:00</div>
+                        <div class="metric-footer text-success">
+                            <span class="trend-icon">▲</span> Live session polling active
+                        </div>
+                    </div>
+
+                    <!-- Interactions Counter -->
+                    <div class="metric-card glass-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Interactions Count</span>
+                            <i data-lucide="fingerprint" class="metric-icon"></i>
+                        </div>
+                        <div class="metric-value" id="interaction-count">0</div>
+                        <div class="metric-footer text-accent">
+                            Clicks, scrolls, inputs recorded
+                        </div>
+                    </div>
+
+                    <!-- Mock Latency -->
+                    <div class="metric-card glass-card">
+                        <div class="metric-header">
+                            <span class="metric-title">API Response Pipeline</span>
+                            <i data-lucide="zap" class="metric-icon"></i>
+                        </div>
+                        <div class="metric-value" id="api-latency">-- ms</div>
+                        <div class="metric-footer text-success" id="latency-status">
+                            Checking route latency...
+                        </div>
+                    </div>
+
+                    <!-- Client Platform Info -->
+                    <div class="metric-card glass-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Access Point Metadata</span>
+                            <i data-lucide="shield-check" class="metric-icon"></i>
+                        </div>
+                        <div class="metric-value-sm" id="client-platform">Detecting...</div>
+                        <div class="metric-footer text-muted" id="client-browser">
+                            Loading user-agent
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Pipeline Log Console -->
+                <div class="pipeline-log-card glass-card">
+                    <div class="card-header">
+                        <div class="window-buttons">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="card-title"><i data-lucide="activity"></i> System Request Routing Engine Logs</div>
+                        <div class="card-actions">
+                            <span class="status-indicator online"></span> RUNNING
+                        </div>
+                    </div>
+                    <div class="console-body log-container" id="pipeline-logs">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: WHY HIRE ME / PROFILE -->
+        <section id="why-hire-me" class="why-hire-me-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Value Proposition</span>
+                    <h2>Why Hire Me?</h2>
+                    <p class="section-desc">Engineering resilient server-side components while scaling up for intelligent agent architectures.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card glass-card">
+                        <div class="why-icon-box python-glow">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <h3>Strong Python & Django Foundation</h3>
+                        <p>Deep comprehension of Django ORM, query optimization, view structures, routing protocols, and database schema mappings. Practical experience building structured systems during intern phases.</p>
+                    </div>
+
+                    <div class="why-card glass-card">
+                        <div class="why-icon-box backend-glow">
+                            <i data-lucide="server"></i>
+                        </div>
+                        <h3>Backend System Engineering</h3>
+                        <p>Understanding database indexing, MVC/MVT principles, authentications, transactional operations in MySQL/SQLite, and Django REST Framework for API connectivity.</p>
+                    </div>
+
+                    <div class="why-card glass-card">
+                        <div class="why-icon-box ai-glow">
+                            <i data-lucide="binary"></i>
+                        </div>
+                        <h3>AI & LLM Transition Focus</h3>
+                        <p>Actively expanding knowledge into AI pipelines: integrating APIs, configuring semantic vector embeddings, parsing structured data, and deploying basic agents and RAG components.</p>
+                    </div>
+
+                    <div class="why-card glass-card">
+                        <div class="why-icon-box growth-glow">
+                            <i data-lucide="trending-up"></i>
+                        </div>
+                        <h3>Growth Mindset & Adaptive Learning</h3>
+                        <p>Completing structured studies (MCA Graduate) and scaling up technical abilities rapidly, testing new architectures, writing clean technical documentation, and exploring production layouts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: SKILLS -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Competencies</span>
+                    <h2>Technical Stack & Skill Visualizations</h2>
+                    <p class="section-desc">Interactive overview of tools, languages, and technical capability indices.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Radar Chart Container -->
+                    <div class="skills-chart-card glass-card">
+                        <div class="card-header">
+                            <div class="card-title"><i data-lucide="radar"></i> Capability Vector Analysis</div>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="skillsRadarChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Skills Slider Progress Bars -->
+                    <div class="skills-levels-card glass-card">
+                        <div class="card-header">
+                            <div class="card-title"><i data-lucide="sliders"></i> Detailed Competency Levels</div>
+                        </div>
+                        <div class="skills-bars-container">
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python Development</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-python" style="width: 0%" data-width="70%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Django Web Framework</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-django" style="width: 0%" data-width="70%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Django REST Framework (DRF)</span>
+                                    <span class="skill-percentage">50%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-drf" style="width: 0%" data-width="50%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL Database Architecting (MySQL/SQLite)</span>
+                                    <span class="skill-percentage">40%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-sql" style="width: 0%" data-width="40%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Frontend Core (HTML5/CSS3/JavaScript)</span>
+                                    <span class="skill-percentage">30%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-frontend" style="width: 0%" data-width="30%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Version Control & Toolchains (Git/GitHub/IDE)</span>
+                                    <span class="skill-percentage">30%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-git" style="width: 0%" data-width="30%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Emerging AI & Agentic Architectures</span>
+                                    <span class="skill-percentage">20%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill progress-ai" style="width: 0%" data-width="20%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Categories Badges -->
+                <div class="skill-categories-grid">
+                    <div class="category-pill-card glass-card">
+                        <h4>Backend</h4>
+                        <div class="pill-group">
+                            <span class="pill">Python</span>
+                            <span class="pill">Django</span>
+                            <span class="pill">Django REST Framework</span>
+                        </div>
+                    </div>
+                    <div class="category-pill-card glass-card">
+                        <h4>Database</h4>
+                        <div class="pill-group">
+                            <span class="pill">MySQL</span>
+                            <span class="pill">SQLite</span>
+                            <span class="pill">SQL</span>
+                            <span class="pill">MySQL Workbench</span>
+                        </div>
+                    </div>
+                    <div class="category-pill-card glass-card">
+                        <h4>Frontend & Tools</h4>
+                        <div class="pill-group">
+                            <span class="pill">HTML5</span>
+                            <span class="pill">CSS3</span>
+                            <span class="pill">JavaScript</span>
+                            <span class="pill">Bootstrap</span>
+                            <span class="pill">Git / GitHub</span>
+                            <span class="pill">VS Code / PyCharm</span>
+                        </div>
+                    </div>
+                    <div class="category-pill-card glass-card">
+                        <h4>Emerging AI & Analytics</h4>
+                        <div class="pill-group">
+                            <span class="pill">Artificial Intelligence</span>
+                            <span class="pill">Machine Learning</span>
+                            <span class="pill">LLM APIs</span>
+                            <span class="pill">Agentic AI Foundations</span>
+                            <span class="pill">RAG Systems</span>
+                            <span class="pill">Data Analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CAREER TIMELINE -->
+        <section id="timeline" class="timeline-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Milestones</span>
+                    <h2>Career Journey & Growth Track</h2>
+                    <p class="section-desc">Interactive chronology showing education, internship experience, and current skill adaptation phases.</p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-rail"></div>
+                    
+                    <!-- Timeline Steps -->
+                    <div class="timeline-nodes-wrapper">
+                        <!-- Node 1: 2022 -->
+                        <div class="timeline-node active" data-year="2022">
+                            <div class="node-indicator">2022</div>
+                            <div class="node-preview">
+                                <h4>MCA Completed</h4>
+                                <span class="badge">Education</span>
+                            </div>
+                        </div>
+
+                        <!-- Node 2: 2023 -->
+                        <div class="timeline-node" data-year="2023">
+                            <div class="node-indicator">2023</div>
+                            <div class="node-preview">
+                                <h4>Backend Internship</h4>
+                                <span class="badge">Experience</span>
+                            </div>
+                        </div>
+
+                        <!-- Node 3: 2024 -->
+                        <div class="timeline-node" data-year="2024">
+                            <div class="node-indicator">2024</div>
+                            <div class="node-preview">
+                                <h4>Advanced Python/Django</h4>
+                                <span class="badge">Self Development</span>
+                            </div>
+                        </div>
+
+                        <!-- Node 4: 2025 -->
+                        <div class="timeline-node" data-year="2025">
+                            <div class="node-indicator">2025</div>
+                            <div class="node-preview">
+                                <h4>REST APIs & System Design</h4>
+                                <span class="badge">Study Focus</span>
+                            </div>
+                        </div>
+
+                        <!-- Node 5: 2026 -->
+                        <div class="timeline-node" data-year="2026">
+                            <div class="node-indicator">2026</div>
+                            <div class="node-preview">
+                                <h4>AI & Intelligent Systems</h4>
+                                <span class="badge">Future Scope</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Details Display Panel -->
+                    <div class="timeline-details-panel glass-card" id="timeline-detail-card">
+                        <div class="timeline-card-header">
+                            <div class="timeline-year-callout" id="timeline-year-text">2022</div>
+                            <div>
+                                <h3 id="timeline-title-text">Master of Computer Applications (MCA) Completed</h3>
+                                <p class="timeline-subtitle" id="timeline-sub-text">IBMRD College, Pune University</p>
+                            </div>
+                        </div>
+                        <div class="timeline-body-text" id="timeline-body-text">
+                            Graduated with a Master's degree in Computer Applications. Developed logical reasoning, algorithms, database operations, and software engineering frameworks. Completed project modules demonstrating standard application structures.
+                        </div>
+                        <div class="timeline-tech-stack">
+                            <span class="tech-stack-title">Focus areas:</span>
+                            <div class="pill-group" id="timeline-stack-pills">
+                                <span class="pill">Algorithms</span>
+                                <span class="pill">Database Systems</span>
+                                <span class="pill">C++</span>
+                                <span class="pill">Java</span>
+                                <span class="pill">Software Engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: PROJECTS & ARCHITECTURES -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Showcase</span>
+                    <h2>Featured Projects & Architectural Blueprints</h2>
+                    <p class="section-desc">Browse scalable system architectures and live backend portfolios.</p>
+                </div>
+
+                <!-- UCL System Architecture Dynamic Diagram -->
+                <div class="ucl-architecture-card glass-card">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <i data-lucide="network"></i> Unified Call Layer (UCL) Communication Architecture Concept
+                        </div>
+                        <span class="badge badge-accent">System Architecture Blueprint</span>
+                    </div>
+
+                    <div class="ucl-architect-grid">
+                        <div class="diagram-canvas">
+                            <div class="architecture-flow-container">
+                                <!-- Interactive Node Group -->
+                                <div class="arch-node identity-node" data-node="identity">
+                                    <div class="node-glow-bg"></div>
+                                    <div class="arch-node-inner">
+                                        <i data-lucide="users"></i>
+                                        <span>Identity Graph</span>
+                                    </div>
+                                    <div class="flow-dot to-routing"></div>
+                                </div>
+
+                                <div class="flow-pipe h-pipe p-1"></div>
+
+                                <div class="arch-node routing-node active" data-node="routing">
+                                    <div class="node-glow-bg"></div>
+                                    <div class="arch-node-inner">
+                                        <i data-lucide="git-pull-request"></i>
+                                        <span>Routing Layer</span>
+                                    </div>
+                                    <div class="flow-dot to-ai"></div>
+                                </div>
+
+                                <div class="flow-pipe h-pipe p-2"></div>
+
+                                <div class="arch-node ai-node" data-node="ai">
+                                    <div class="node-glow-bg"></div>
+                                    <div class="arch-node-inner">
+                                        <i data-lucide="brain-circuit"></i>
+                                        <span>AI Intelligence</span>
+                                    </div>
+                                    <div class="flow-dot to-security"></div>
+                                </div>
+
+                                <div class="flow-pipe h-pipe p-3"></div>
+
+                                <div class="arch-node security-node" data-node="security">
+                                    <div class="node-glow-bg"></div>
+                                    <div class="arch-node-inner">
+                                        <i data-lucide="lock"></i>
+                                        <span>Security Shield</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Details of selected component -->
+                        <div class="arch-details-sidebar" id="arch-details-sidebar">
+                            <h4 id="arch-node-title">Communication Routing Layer</h4>
+                            <p class="arch-tagline" id="arch-node-tagline">Dynamic routing matrices and unified delivery nodes</p>
+                            <p id="arch-node-desc">
+                                Re-routes message envelopes and real-time audio streams across disparate carrier interfaces. Ensures direct delivery regardless of active caller endpoint configuration, unifying legacy grids under a singular routing channel.
+                            </p>
+                            <div class="arch-node-tech">
+                                <strong>Impl:</strong> <span class="badge" id="arch-node-tech-pill">Django API, Redis Channels, WebSockets</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Filter Tools -->
+                <div class="projects-toolbar glass-card">
+                    <div class="search-input-wrapper">
+                        <i data-lucide="search" class="search-icon"></i>
+                        <input type="text" id="project-search" placeholder="Search projects by title, stack, or descriptions...">
+                    </div>
+                    <div class="filter-btn-group">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="backend">Backend (Django)</button>
+                        <button class="filter-btn" data-filter="ai">AI / Agentic</button>
+                        <button class="filter-btn" data-filter="concept">System Design</button>
+                    </div>
+                </div>
+
+                <!-- Project Grid Layout -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1: AI Academic Assistant Chatbot -->
+                    <div class="project-card glass-card" data-tags="ai backend">
+                        <div class="project-image-placeholder prj-ai-assistant">
+                            <i data-lucide="graduation-cap"></i>
+                            <div class="canvas-mask"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <span class="badge badge-accent">Production Ready</span>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <h3>AI Academic Assistant Chatbot</h3>
+                            <p class="project-short-desc">
+                                AI-powered educational assistant that retrieves academic guides, answers course materials, and increases productivity.
+                            </p>
+                            <ul class="project-feature-list">
+                                <li>Intelligent context retrievals (RAG)</li>
+                                <li>Academic resources structured indexes</li>
+                                <li>Django API integration endpoints</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>REST API</span>
+                                <span>OpenAI API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Unified Call Layer Concept -->
+                    <div class="project-card glass-card" data-tags="concept backend">
+                        <div class="project-image-placeholder prj-ucl">
+                            <i data-lucide="network"></i>
+                            <div class="canvas-mask"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <span class="badge badge-secondary">Architecture Concept</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3>Unified Call Layer (UCL) Architecture</h3>
+                            <p class="project-short-desc">
+                                Next-gen communications system design unifying telephony grids, instant channels, and identities into one API surface.
+                            </p>
+                            <ul class="project-feature-list">
+                                <li>Graph identity resolvers</li>
+                                <li>Vocal stream AI routing triggers</li>
+                                <li>High-throughput communication layer</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>System Design</span>
+                                <span>Django ORM</span>
+                                <span>WebSocket</span>
+                                <span>Security Matrix</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: CRM Management System -->
+                    <div class="project-card glass-card" data-tags="backend">
+                        <div class="project-image-placeholder prj-crm">
+                            <i data-lucide="users-round"></i>
+                            <div class="canvas-mask"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <span class="badge badge-success">Internship Project</span>
+                                <span class="project-year">2023</span>
+                            </div>
+                            <h3>CRM Business Workflow Platform</h3>
+                            <p class="project-short-desc">
+                                Customer management tool built during a professional development internship to organize pipelines and customer funnels.
+                            </p>
+                            <ul class="project-feature-list">
+                                <li>Role-based client management portals</li>
+                                <li>Clean transactional query pipelines</li>
+                                <li>Authentication & permission matrices</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>MySQL</span>
+                                <span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Personal Portfolio AI Assistant -->
+                    <div class="project-card glass-card" data-tags="ai backend">
+                        <div class="project-image-placeholder prj-portfolio-assistant">
+                            <i data-lucide="bot-message-square"></i>
+                            <div class="canvas-mask"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <span class="badge badge-accent">Live Deployment</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3>Portfolio AI Assistant Engine</h3>
+                            <p class="project-short-desc">
+                                Dedicated chat chatbot system integrated into this portfolio, mapping queries directly to developer statistics.
+                            </p>
+                            <ul class="project-feature-list">
+                                <li>Heuristic NLP parser engine</li>
+                                <li>Simulated thinking-to-type animations</li>
+                                <li>Deep responsive layout structure</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>JavaScript</span>
+                                <span>NLP Mapping</span>
+                                <span>CSS Animation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Resume Analyzer (COMING SOON) -->
+                    <div class="project-card glass-card upcoming-card" data-tags="ai backend">
+                        <div class="project-image-placeholder prj-resume-analyzer">
+                            <i data-lucide="file-search-2"></i>
+                            <div class="canvas-mask"></div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <span class="badge badge-warning">Currently Building</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3>Resume Analyzer & Optimizer</h3>
+                            <p class="project-short-desc">
+                                AI agent pipeline that parses PDF resumes, indexes formatting errors, and recommends targeted structural adjustments.
+                            </p>
+                            <ul class="project-feature-list">
+                                <li>Extract semantic file blocks</li>
+                                <li>Identify backend/AI alignment criteria</li>
+                                <li>Suggest optimal phrasing and structures</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>LLM Agents</span>
+                                <span>PDF Parser</span>
+                                <span>RAG Matrix</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: GITHUB LIVE INTEGRATION -->
+        <section id="github-stats" class="github-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Dev Metrics</span>
+                    <h2>GitHub Live Performance & Code Output</h2>
+                    <p class="section-desc">Asynchronously fetched parameters tracking repository logs and profile metrics.</p>
+                </div>
+
+                <div class="github-dashboard-grid">
+                    <!-- GitHub Profile Overview -->
+                    <div class="github-profile-card glass-card">
+                        <div class="gh-user-banner">
+                            <div class="gh-avatar-frame">
+                                <i data-lucide="github" class="gh-fallback-avatar"></i>
+                            </div>
+                            <div class="gh-user-info">
+                                <h3 id="github-username">tedy-art</h3>
+                                <p id="github-bio">Backend Engineer transitioning to AI Engineering</p>
+                            </div>
+                        </div>
+
+                        <div class="gh-profile-metrics">
+                            <div class="gh-metric-box">
+                                <span class="lbl">Repositories</span>
+                                <span class="val" id="github-repos">--</span>
+                            </div>
+                            <div class="gh-metric-box">
+                                <span class="lbl">Stars Count</span>
+                                <span class="val" id="github-stars">--</span>
+                            </div>
+                            <div class="gh-metric-box">
+                                <span class="lbl">Followers</span>
+                                <span class="val" id="github-followers">--</span>
+                            </div>
+                        </div>
+
+                        <a href="https://github.com/tedy-art" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full"><i data-lucide="external-link"></i> Access GitHub Profile</a>
+                    </div>
+
+                    <!-- Git Activity Metrics -->
+                    <div class="github-activity-card glass-card">
+                        <div class="card-header">
+                            <div class="card-title"><i data-lucide="code-xml"></i> Top Language Breakdown</div>
+                        </div>
+                        <div class="language-bars-grid" id="github-languages">
+                            <!-- Populated dynamically -->
+                            <div class="loading-spinner-wrapper">
+                                <div class="spinner"></div>
+                                <span>Mapping repository structures...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulating Git Heatmap -->
+                <div class="github-heatmap-card glass-card">
+                    <div class="card-header">
+                        <div class="card-title"><i data-lucide="calendar-days"></i> Coding Contributions Pipeline (Past 12 Months)</div>
+                        <span class="heatmap-legend">
+                            Less <span class="square lvl-0"></span><span class="square lvl-1"></span><span class="square lvl-2"></span><span class="square lvl-3"></span><span class="square lvl-4"></span> More
+                        </span>
+                    </div>
+                    <div class="heatmap-wrapper">
+                        <div class="heatmap-grid" id="contribution-grid">
+                            <!-- Generated by Javascript dynamically -->
+                        </div>
+                    </div>
+                    <div class="heatmap-footer">
+                        <span>Total commits tracked: <strong id="total-commits">--</strong> in past 365 days</span>
+                        <span>Update Frequency: 24h caching</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: ASK TEJAS AI CHATBOT -->
+        <section id="ask-ai" class="chatbot-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">AI Subsystem</span>
+                    <h2>Ask Tejas AI Agent Node</h2>
+                    <p class="section-desc">Interrogate the local knowledge model regarding Tejas's projects, experience, and development roadmap.</p>
+                </div>
+
+                <div class="chat-container glass-card">
+                    <!-- Chat Window Info -->
+                    <div class="chat-window-header">
+                        <div class="ai-status">
+                            <div class="pulse-indicator online"></div>
+                            <div>
+                                <span class="ai-title">Ask Tejas AI</span>
+                                <span class="ai-mode">Knowledge Base v1.2</span>
+                            </div>
+                        </div>
+                        <button class="btn-clear-chat" id="btn-clear-chat" title="Reset Conversational Buffer"><i data-lucide="rotate-ccw"></i></button>
+                    </div>
+
+                    <!-- Conversation Thread -->
+                    <div class="chat-thread" id="chat-thread">
+                        <div class="chat-bubble bot">
+                            <div class="bubble-avatar"><i data-lucide="bot"></i></div>
+                            <div class="bubble-content">
+                                <p>Greetings! I am the <strong>Ask Tejas AI</strong> system, initialized with data on Tejas Falke's developer qualifications, portfolios, and backend projects.</p>
+                                <p>Ask me any specific query or select one of the core question modules below:</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Chip Actions -->
+                    <div class="quick-question-chips" id="quick-chips">
+                        <button class="chip-btn" data-question="Tell me about Tejas">Tell me about Tejas</button>
+                        <button class="chip-btn" data-question="Show his Django experience">Show his Django experience</button>
+                        <button class="chip-btn" data-question="Explain the UCL project">Explain the UCL project</button>
+                        <button class="chip-btn" data-question="What technologies does he know?">What technologies does he know?</button>
+                        <button class="chip-btn" data-question="Why should I hire Tejas?">Why should I hire Tejas?</button>
+                        <button class="chip-btn" data-question="Show AI-related projects">Show AI-related projects</button>
+                    </div>
+
+                    <!-- Message Submission Frame -->
+                    <div class="chat-input-row">
+                        <input type="text" id="chat-input" placeholder="Query candidate qualifications or system architectures..." autocomplete="off">
+                        <button id="chat-send" class="btn btn-primary" aria-label="Send query"><i data-lucide="send"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 9: MODERN BLOG -->
+        <section id="blog" class="blog-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Publications</span>
+                    <h2>Technical Blog & Architecture Writeups</h2>
+                    <p class="section-desc">Read opinions on Django scaling systems, agent paradigms, and software transitions.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Blog Post 1 -->
+                    <article class="blog-card glass-card" data-post-id="1">
+                        <div class="blog-banner-placeholder bg-django-post">
+                            <i data-lucide="server"></i>
+                        </div>
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span class="blog-category">Python & Django</span>
+                                <span class="blog-date">May 15, 2026</span>
+                            </div>
+                            <h3>Optimizing Django ORM Pipelines for Relational Scale</h3>
+                            <p class="blog-excerpt">
+                                An in-depth inspection of Django ORM's select_related and prefetch_related functions, preventing n+1 query cycles in complex CRM layouts.
+                            </p>
+                            <button class="btn-read-more">Read System Document <i data-lucide="arrow-up-right"></i></button>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 2 -->
+                    <article class="blog-card glass-card" data-post-id="2">
+                        <div class="blog-banner-placeholder bg-ai-post">
+                            <i data-lucide="brain-circuit"></i>
+                        </div>
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span class="blog-category">Artificial Intelligence</span>
+                                <span class="blog-date">April 02, 2026</span>
+                            </div>
+                            <h3>Transition Paths: Moving from Django Backend to AI Engineering</h3>
+                            <p class="blog-excerpt">
+                                How core backend disciplines (APIs, DB operations, concurrency) align with RAG indexing, local vector generation, and LLM orchestration.
+                            </p>
+                            <button class="btn-read-more">Read System Document <i data-lucide="arrow-up-right"></i></button>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post 3 -->
+                    <article class="blog-card glass-card" data-post-id="3">
+                        <div class="blog-banner-placeholder bg-ucl-post">
+                            <i data-lucide="network"></i>
+                        </div>
+                        <div class="blog-body">
+                            <div class="blog-meta">
+                                <span class="blog-category">Technical Architecture</span>
+                                <span class="blog-date">March 10, 2026</span>
+                            </div>
+                            <h3>Conceptualizing Unified Communication Layer (UCL) Networks</h3>
+                            <p class="blog-excerpt">
+                                An architectural analysis on combining SIP, WebSocket, and WebRTC protocols under a unified REST routing framework.
+                            </p>
+                            <button class="btn-read-more">Read System Document <i data-lucide="arrow-up-right"></i></button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 10: CONTACT & CALL SCHEDULER -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Communication</span>
+                    <h2>Secure Connection Request Channel</h2>
+                    <p class="section-desc">Initiate business relations, download professional documents, or calendar a session.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info & Quick Downloads -->
+                    <div class="contact-info-panel glass-card">
+                        <h3>Connect Directly</h3>
+                        <p class="panel-intro">Recruiters and technical teams can initiate inquiries directly. System responses monitored inside a 12-hour queue.</p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:tejasfalke.dev@gmail.com" class="method-card">
+                                <i data-lucide="mail"></i>
+                                <div>
+                                    <span class="method-title">Direct Email</span>
+                                    <span class="method-value">tejasfalke.dev@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/tejasfalke/" target="_blank" rel="noopener noreferrer" class="method-card">
+                                <i data-lucide="linkedin"></i>
+                                <div>
+                                    <span class="method-title">LinkedIn Channel</span>
+                                    <span class="method-value">in/tejasfalke</span>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/tedy-art" target="_blank" rel="noopener noreferrer" class="method-card">
+                                <i data-lucide="github"></i>
+                                <div>
+                                    <span class="method-title">Code Repository</span>
+                                    <span class="method-value">github.com/tedy-art</span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="doc-download-box">
+                            <h4>Professional Artifacts</h4>
+                            <p>Retrieve the latest version of Tejas's Curriculum Vitae.</p>
+                            <!-- Simulating Resume Download -->
+                            <a href="#" id="resume-download-btn" class="btn btn-secondary"><i data-lucide="download"></i> Download Resume (PDF)</a>
+                        </div>
+
+                        <div class="scheduler-box">
+                            <h4>Need an aligned briefing?</h4>
+                            <p>Arrange a synchronous technical alignment call.</p>
+                            <button id="btn-schedule-modal" class="btn btn-tertiary"><i data-lucide="calendar"></i> Schedule Discussion</button>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Form -->
+                    <div class="contact-form-panel glass-card">
+                        <h3>Transmit Secure Message</h3>
+                        <form id="contact-form" class="secure-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Requester Name</label>
+                                    <input type="text" id="contact-name" name="name" placeholder="Hiring Manager / Recruiter Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email Return Route</label>
+                                    <input type="email" id="contact-email" name="email" placeholder="name@company.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-subject">Topic Classification</label>
+                                <select id="contact-subject" name="subject">
+                                    <option value="General Hire">Opportunity: Full-time / Remote</option>
+                                    <option value="Internship opportunity">Opportunity: Backend/AI Intern</option>
+                                    <option value="Contract work">Opportunity: Project Contract</option>
+                                    <option value="Technical Question">System Design Queries</option>
+                                    <option value="Other">General Discussion</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Message Payload</label>
+                                <textarea id="contact-message" name="message" rows="6" placeholder="Detail your technical profile requirements, location options, and target stack..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full"><i data-lucide="send"></i> Transmit Packet</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer-bar">
+        <div class="container footer-content">
+            <span>&copy; 2026 Tejas Dattatraya Falke. Built on Python/Django principles.</span>
+            <span class="system-status">SYS_STATUS: <span class="active-pulse"></span> PIPELINE_STABLE</span>
+        </div>
+    </footer>
+
+    <!-- HIDDEN DEVELOPER TERMINAL CONSOLE SYSTEM -->
+    <div class="terminal-overlay" id="terminal-overlay">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-title">
+                    <i data-lucide="terminal"></i> tdf@console: ~ (System Active)
+                </div>
+                <div class="header-buttons">
+                    <button class="console-action-btn" id="terminal-clear-btn" title="Clear Console (clear)"><i data-lucide="trash-2"></i></button>
+                    <button class="console-action-btn" id="terminal-close-btn" title="Exit (exit)"><i data-lucide="x"></i></button>
+                </div>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <div class="terminal-line system-msg">Initializing Antigravity Kernel v1.0.4...</div>
+                <div class="terminal-line system-msg">Loading Tejas Dattatraya Falke's capability nodes... Done.</div>
+                <div class="terminal-line system-msg">Type 'help' to list available command pipelines.</div>
+                <div class="terminal-line">&nbsp;</div>
+            </div>
+            <div class="terminal-input-line">
+                <span class="prompt">tdf@console:~$</span>
+                <input type="text" id="terminal-input" autocomplete="off" autofocus>
+            </div>
+        </div>
+    </div>
+
+    <!-- READ BLOG MODAL SYSTEM -->
+    <div class="modal-overlay" id="blog-modal">
+        <div class="modal-window glass-card">
+            <button class="modal-close-btn" id="blog-modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-content-container" id="blog-modal-content">
+                <!-- Injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MOCK SCHEDULER MODAL SYSTEM -->
+    <div class="modal-overlay" id="schedule-modal">
+        <div class="modal-window scheduler-modal glass-card">
+            <button class="modal-close-btn" id="schedule-modal-close"><i data-lucide="x"></i></button>
+            <h3>Schedule Technical Alignment Call</h3>
+            <p>Select your target timezone and availability. Simulated directly on-chain.</p>
+            
+            <div class="scheduler-calendar-container">
+                <div class="calendar-days-panel">
+                    <h4>Select a date</h4>
+                    <div class="calendar-grid">
+                        <button class="cal-day">Mon 8</button>
+                        <button class="cal-day active">Tue 9</button>
+                        <button class="cal-day">Wed 10</button>
+                        <button class="cal-day">Thu 11</button>
+                        <button class="cal-day">Fri 12</button>
+                    </div>
+                </div>
+                <div class="calendar-times-panel">
+                    <h4>Select a slot</h4>
+                    <div class="slots-grid">
+                        <button class="time-slot active">10:00 AM IST</button>
+                        <button class="time-slot">11:30 AM IST</button>
+                        <button class="time-slot">02:00 PM IST</button>
+                        <button class="time-slot">04:30 PM IST</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scheduler-actions">
+                <button id="btn-confirm-schedule" class="btn btn-primary btn-full"><i data-lucide="calendar-check"></i> Lock Appointment Slot</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
